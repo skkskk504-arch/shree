@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Form</title>
+<link rel="stylesheet" href="cs.css">
+<script src="day.js" defer></script>
+</head>
+<body>
+    <form>
+        <label for="gender">Gender:</label><br>    
+        <input id="male" type="radio" name="gender" value="male">male
+        
+        <input id="female" type="radio" name="gender" value="female">female
+    
+        <input id="other" type="radio" name="gender" value="other">others
+        <br><br>
+      
+        <label for="topics">Topics:</label><br>
+        <input id="topics" type="radio" name="topic" value="csit">csit
+        <input id="topics" type="radio" name="topic" value="bca">bca<br><br>
+        <label for="programming">Programming:</label><br>
+        <input id="programming" type="checkbox"  name="program" value="html">Html
+        <input id="programming" type="checkbox" name="program" value="css">Css
+        <input id="programming" type="checkbox" name="program" value="javascript">JavaScript
+<label for="sports">Sports:</label><br>
+<select name="sports" id="sports">
+    <option value="cricket">Cricket</option>
+    <option value="football" >Football</option>
+    <option value="basketball">Basketball</option>
+    <option value="volleyball" selected>Volleyball</option>
+</select><br><br>
+<label for="dic" >Description:</label><br>
+<textarea name="dic" id="dic" cols="20" rows="20">Hello!</textarea><br><br>
+<label for="si">select income</label>
+<input id="si" type="range" name="income" min="10000" max="50000" >
+<output id="si-output" name="income" for="si">30000</output><br><br>
+      <input type="submit" value="register"><br><br>
+      
+    </form>
+   
+    
+</body>
+</html>
